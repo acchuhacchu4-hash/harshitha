@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Harshitha R Shekar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .about-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+        .info-item {
+            margin-bottom: 1.5rem;
+        }
+        .info-item h4 {
+            color: var(--primary);
+            margin-bottom: 0.3rem;
+        }
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .skill-tag {
+            background: var(--white);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            font-weight: 500;
+            color: var(--primary);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">HARSHITHA.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="certification.html">Certification</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="about-page" style="padding-top: 150px;">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="profile.jpg" alt="Harshitha R Shekar">
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <h2 style="font-size: 3rem; color: var(--primary); margin-bottom: 1.5rem;">Dedicated & Responsible</h2>
+                    <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem;">
+                        I am currently a Bachelor of Computer Application student. I consider myself a responsible and orderly person, always looking forward to gaining my first work experience and contributing to impactful projects.
+                    </p>
+                    
+                    <div class="info-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="info-item">
+                            <h4>Location</h4>
+                            <p>Tiptur, Karnataka</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Email</h4>
+                            <p>acchuhacchu4@gmail.com</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Languages</h4>
+                            <p>English, Kannada</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Role</h4>
+                            <p>BCA Student / Aspiring Dev</p>
+                        </div>
+                    </div>
+
+                    <h3 style="margin-top: 2rem; color: var(--primary);">Key Technical Skills</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C Language</span>
+                        <span class="skill-tag">Web Technologies</span>
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Software Engineering</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: var(--white);">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Personal Interests</h2>
+        </div>
+        <div style="display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap;">
+            <div class="interest" style="text-align: center;">
+                <i class="fa-solid fa-code" style="font-size: 2rem; color: var(--accent);"></i>
+                <p style="margin-top: 0.5rem; font-weight: 600;">Coding</p>
+            </div>
+            <div class="interest" style="text-align: center;">
+                <i class="fa-solid fa-book" style="font-size: 2rem; color: var(--accent);"></i>
+                <p style="margin-top: 0.5rem; font-weight: 600;">Learning</p>
+            </div>
+            <div class="interest" style="text-align: center;">
+                <i class="fa-solid fa-users" style="font-size: 2rem; color: var(--accent);"></i>
+                <p style="margin-top: 0.5rem; font-weight: 600;">Volunteering</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:acchuhacchu4@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+        <p>&copy; 2026 Harshitha R Shekar. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>

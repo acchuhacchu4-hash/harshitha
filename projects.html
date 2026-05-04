@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects & Experience | Harshitha R Shekar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        .project-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            margin-bottom: 2rem;
+        }
+        .project-card:hover {
+            transform: translateY(-10px);
+        }
+        .project-img {
+            height: 200px;
+            background: var(--secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary);
+        }
+        .project-info {
+            padding: 2rem;
+        }
+        .project-tag {
+            background: var(--bg);
+            padding: 0.3rem 0.8rem;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-right: 0.5rem;
+        }
+        .experience-box {
+            border-left: 4px solid var(--primary);
+            padding-left: 2rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        .experience-box::before {
+            content: '';
+            position: absolute;
+            left: -10px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            background: var(--primary);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">HARSHITHA.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="certification.html">Certification</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section style="padding-top: 150px;">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Work Experience</h2>
+        </div>
+        
+        <div class="experience-box" data-aos="fade-up">
+            <h3 style="color: var(--primary);">Project Intern</h3>
+            <p style="font-weight: 600; color: var(--accent);">Aikshetra Tech Solutions Private Limited</p>
+            <p style="color: var(--text-muted); margin-top: 1rem;">
+                Actively participated in project development, gaining hands-on experience with modern software development lifecycles and team collaboration.
+            </p>
+        </div>
+    </section>
+
+    <section style="background: #fdfdfd;">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Academic Projects</h2>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+            <!-- Project 1 -->
+            <div class="project-card" data-aos="fade-up">
+                <div class="project-img">
+                    <i class="fa-solid fa-laptop-code"></i>
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">Java</span>
+                    <span class="project-tag">Swing</span>
+                    <h3 style="margin-top: 1rem;">Inventory Management System</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem;">A desktop application developed to manage stock and inventory efficiently using Java.</p>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="project-img">
+                    <i class="fa-brands fa-python"></i>
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">Python</span>
+                    <span class="project-tag">Automation</span>
+                    <h3 style="margin-top: 1rem;">Data Scraper Tool</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem;">A Python-based utility to automate data extraction from various web sources for research purposes.</p>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="project-img" style="background: var(--accent); color: white;">
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">HTML/CSS</span>
+                    <span class="project-tag">JS</span>
+                    <h3 style="margin-top: 1rem;">Personal Portfolio</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem;">A professional, responsive multi-page portfolio website showcasing my skills and journey.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:acchuhacchu4@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+        <p>&copy; 2026 Harshitha R Shekar. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>

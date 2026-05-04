@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications | Harshitha R Shekar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .cert-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+            border: 1px dashed var(--accent);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .cert-card:hover {
+            border-style: solid;
+            transform: scale(1.02);
+            background: var(--secondary);
+        }
+        .cert-icon {
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">HARSHITHA.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="certification.html" class="active">Certification</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section style="padding-top: 150px;">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Certifications</h2>
+            <p style="color: var(--text-muted); margin-top: 1rem;">Recognition for professional skills and continuous learning.</p>
+        </div>
+
+        <div class="cert-grid">
+            <!-- Cert Placeholder 1 -->
+            <div class="cert-card" data-aos="fade-up">
+                <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                <h3>Java Specialist</h3>
+                <p style="color: var(--text-muted); margin: 1rem 0;">Certificate of completion for advanced Java programming.</p>
+                <button class="btn btn-outline btn-sm" style="padding: 0.5rem 1rem;">View Certificate</button>
+            </div>
+
+            <!-- Cert Placeholder 2 -->
+            <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+                <h3>Python for Data Science</h3>
+                <p style="color: var(--text-muted); margin: 1rem 0;">Recognizing expertise in Python libraries and data manipulation.</p>
+                <button class="btn btn-outline btn-sm" style="padding: 0.5rem 1rem;">View Certificate</button>
+            </div>
+
+            <!-- Cert Placeholder 3 -->
+            <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="cert-icon"><i class="fa-solid fa-stamp"></i></div>
+                <h3>Web Development</h3>
+                <p style="color: var(--text-muted); margin: 1rem 0;">Mastery of modern HTML, CSS, and Javascript technologies.</p>
+                <button class="btn btn-outline btn-sm" style="padding: 0.5rem 1rem;">View Certificate</button>
+            </div>
+        </div>
+
+        <div style="margin-top: 100px; text-align: center; background: var(--white); padding: 4rem; border-radius: 30px; box-shadow: var(--shadow);" data-aos="zoom-in">
+            <h3 style="color: var(--primary);">More Coming Soon!</h3>
+            <p style="color: var(--text-muted); margin-top: 1rem;">I am constantly learning and updating my skillset. New certifications will be uploaded here shortly.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:acchuhacchu4@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+        <p>&copy; 2026 Harshitha R Shekar. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
